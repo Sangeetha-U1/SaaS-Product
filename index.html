@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Landing Page</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: red;
+        }
+
+        /* HERO IMAGE FIX */
+        .hero-img {
+            object-fit: cover;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .pricing-card {
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+
+        .pricing-card:hover {
+            transform: scale(1.05);
+        }
+
+        .testimonial {
+            background: #f8f9fa;
+            padding: 60px 0;
+        }
+
+        footer {
+            background: black;
+            color: #fff;
+            padding: 40px 0;
+        }
+
+        footer a {
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        h3 {
+            font-weight: bold;
+            text-decoration: underline;
+            color: crimson;
+        }
+
+        /* MOBILE FIX */
+        @media (max-width: 768px) {
+            .hero-section {
+                height: auto !important;
+                min-height: 100vh;
+                padding: 20px;
+            }
+
+            .hero-section h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-section p {
+                font-size: 1rem;
+            }
+
+            .btn-lg {
+                font-size: 1rem;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <h2 class="mb-0">SaaS Product</h2>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#pricing">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link active" href="#testimonials">Testimonials</a></li>
+               <li class="nav-item"><a class="nav-link active" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION (IMG-FLUID VERSION) -->
+<section class="hero-section position-relative" style="height:100vh; overflow:hidden;">
+
+    <!-- Image -->
+    <img src="kaweewatt-hand-5983140.jpg"
+         class="img-fluid w-100 h-100 position-absolute top-0 start-0 hero-img"
+         alt="Hero Image">
+
+    <!-- Overlay -->
+    <div class="position-absolute top-0 start-0 w-100 h-100"
+         style="background: rgba(0,0,0,0.5);"></div>
+
+    <!-- Content -->
+    <div class="container position-relative d-flex flex-column justify-content-center align-items-center text-center text-white"
+         style="height:100%;">
+        <h1 class="fw-bold mb-3 display-5">Start Your Business with SaaS Products</h1>
+        <p class="lead mb-4">Explore our platform and make your online business easier.</p>
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>FEATURES</h2>
+            <p>Tools that make your business easier</p>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fa-solid fa-laptop"></i></div>
+                <h5>Cloud Management</h5>
+                <p>Manage your data securely.</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+                <h5>Fast Performance</h5>
+                <p>Quick and efficient data handling.</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+                <h5>Secure & Reliable</h5>
+                <p>Your data is always safe and protected.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>Pricing</h2>
+            <p>Choose the plan that fits your needs</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-4">
+                <div class="card pricing-card text-center h-100">
+                    <h4>Basic</h4>
+                    <h2>₹799/month</h2>
+                    <p>Perfect for beginners</p>
+                    <ul class="list-unstyled">
+                        <li>✔ 5 projects</li>
+                        <li>✔ 10 users</li>
+                        <li>✔ Email support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary">Get It</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card pricing-card text-center h-100">
+                    <h4>Pro</h4>
+                    <h2>₹1500/month</h2>
+                    <p>Best for growing businesses</p>
+                    <ul class="list-unstyled">
+                        <li>✔ 50 projects</li>
+                        <li>✔ 60 users</li>
+                        <li>✔ Priority support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary">Get It</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card pricing-card text-center h-100">
+                    <h4>Enterprise</h4>
+                    <h2>₹1999/month</h2>
+                    <p>For large businesses</p>
+                    <ul class="list-unstyled">
+                        <li>✔ Unlimited projects</li>
+                        <li>✔ Unlimited users</li>
+                        <li>✔ 24/7 support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary">Get It</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonial text-center">
+    <div class="container">
+        <h2 class="mb-5">Customer Reviews</h2>
+
+        <div class="mb-4">
+            <p>"SaaS has different plans that make it unique."</p>
+            <h6>- Swara Rayipudi</h6>
+        </div>
+
+        <div>
+            <p>"A great product with strong security and support."</p>
+            <h6>- Rajashekar Kamala</h6>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container text-center">
+        <h3>SaaS Product</h3>
+        <p>&copy; 2026 SaaS. All rights reserved.</p>
+        <a href="#" class="text-white me-3">Privacy Policy</a>
+        <a href="#" class="text-white">Terms of Service</a>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
